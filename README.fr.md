@@ -1,5 +1,7 @@
 # MCP recherche produits & ventes des boutiques Etsy
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510/badge.svg)](https://www.tensorblock.co/mcp/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510)
+
 Quand on vend sur Etsy, on veut savoir deux choses : **ce qui se vend et qui le vend sur un mot-clé**, et **combien la concurrence vend chaque jour**. Ce MCP relie deux Actors Apify à votre assistant IA :
 
 - **Etsy Search Scraper** : résultats de recherche Etsy en temps réel par mot-clé, marché ou catégorie (titre, prix, boutique, badges, rang). Pour la recherche de produits et de mots-clés.

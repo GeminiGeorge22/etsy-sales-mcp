@@ -1,5 +1,7 @@
 # Etsy 상품 조사 & 샵 판매량 MCP 서버
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510/badge.svg)](https://www.tensorblock.co/mcp/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510)
+
 Etsy에서 판매한다면 궁금한 건 두 가지입니다. **이 키워드에서 무엇이, 누가 팔리는지**, 그리고 **경쟁 샵이 매일 얼마나 파는지**. 이 MCP는 두 개의 Apify Actor를 AI 어시스턴트에 연결합니다.
 
 - **Etsy 검색 수집기 (Etsy Search Scraper)**: 키워드·마켓·카테고리별 실시간 검색 결과(제목, 가격, 샵, 배지, 순위). 상품 소싱과 키워드 조사용.

@@ -1,5 +1,7 @@
 # Etsy-Produktrecherche & Shop-Verkaufszahlen — MCP-Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510/badge.svg)](https://www.tensorblock.co/mcp/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510)
+
 Wer auf Etsy verkauft, will zwei Dinge wissen: **was sich zu einem Suchbegriff verkauft und wer es verkauft**, und **wie viel die Konkurrenz jeden Tag verkauft**. Dieser MCP verbindet zwei Apify-Actors mit deinem KI-Assistenten:
 
 - **Etsy Search Scraper**: Live-Suchergebnisse von Etsy nach Suchbegriff, Markt oder Kategorie (Titel, Preis, Shop, Badges, Rang). Für Produkt- und Keyword-Recherche.

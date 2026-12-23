@@ -1,5 +1,7 @@
 # Etsy リサーチ & ショップ売上 MCP サーバー
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510/badge.svg)](https://www.tensorblock.co/mcp/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510)
+
 Etsy で売るなら知りたいのは 2 つ。**そのキーワードで何が、誰が売れているか**、そして**競合ショップが毎日どれだけ売っているか**。この MCP は 2 つの Apify Actor を AI アシスタントにつなぎます。
 
 - **Etsy 検索スクレイパー（Etsy Search Scraper）**：キーワード・マーケット・カテゴリ別のリアルタイム検索結果（タイトル、価格、ショップ、バッジ、順位）。商品リサーチやキーワード調査に。

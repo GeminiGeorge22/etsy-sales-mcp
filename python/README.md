@@ -1,5 +1,7 @@
 # etsy-sales-mcp (Python)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510/badge.svg)](https://www.tensorblock.co/mcp/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510)
+
 <!-- mcp-name: io.github.GeminiGeorge22/etsy-sales-mcp -->
 
 Python version of the [etsy-sales-mcp](https://github.com/GeminiGeorge22/etsy-sales-mcp) stdio MCP server, built on the official [`mcp`](https://pypi.org/project/mcp/) Python SDK. Same tools, same `APIFY_TOKEN` env var, same hosted endpoint as the Node.js server.
