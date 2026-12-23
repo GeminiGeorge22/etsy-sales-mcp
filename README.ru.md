@@ -1,5 +1,7 @@
 # MCP для анализа товаров и продаж магазинов Etsy
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510/badge.svg)](https://www.tensorblock.co/mcp/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510)
+
 Продавцу на Etsy важны две вещи: **что и у кого продаётся по ключевому запросу** и **сколько каждый день продают конкуренты**. Этот MCP подключает к вашему ИИ-ассистенту два Actor'а Apify:
 
 - **Etsy Search Scraper**: живая выдача поиска Etsy по ключевому слову, рынку или категории (название, цена, магазин, бейджи, позиция). Для поиска товаров и подбора ключевых слов.

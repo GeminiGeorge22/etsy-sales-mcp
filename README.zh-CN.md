@@ -1,5 +1,7 @@
 # Etsy 选品与店铺销量 MCP 服务器（Etsy 数据采集）
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510/badge.svg)](https://www.tensorblock.co/mcp/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510)
+
 做 Etsy 跨境电商，最想知道的两件事：**这个关键词下卖什么、谁在卖**，以及**竞品店铺每天卖了多少单**。这个 MCP 把两个 Apify Actor 接进你的 AI 助手：
 
 - **Etsy 搜索采集（Etsy Search Scraper）**：按关键词、站点、类目抓取实时搜索结果（标题、价格、店铺、徽章、排名），用于 Etsy 选品和关键词调研。

@@ -1,5 +1,7 @@
 # Etsy Search & Shop Sales MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510/badge.svg)](https://www.tensorblock.co/mcp/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510)
+
 [![Etsy Sales MCP MCP connector](https://glama.ai/mcp/connectors/io.github.GeminiGeorge22/etsy-sales-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.GeminiGeorge22/etsy-sales-mcp)
 
 **Languages:** English · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md)

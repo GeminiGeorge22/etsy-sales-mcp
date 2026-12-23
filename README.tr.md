@@ -1,5 +1,7 @@
 # Etsy ürün araştırması ve mağaza satışları MCP sunucusu
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510/badge.svg)](https://www.tensorblock.co/mcp/servers/github-geminigeorge22-etsy-sales-mcp-f55b2510)
+
 Etsy'de satış yapıyorsanız iki şeyi bilmek istersiniz: **bir anahtar kelimede ne satılıyor ve kim satıyor**, bir de **rakipleriniz her gün ne kadar satıyor**. Bu MCP iki Apify Actor'ını yapay zekâ asistanınıza bağlar:
 
 - **Etsy Search Scraper**: anahtar kelime, pazar veya kategoriye göre canlı Etsy arama sonuçları (başlık, fiyat, mağaza, rozetler, sıra). Ürün ve anahtar kelime araştırması için.
